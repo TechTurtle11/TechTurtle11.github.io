@@ -6,6 +6,15 @@
   <title>{{ site.name }} | {{ site.title }}</title>
   {%- seo title=false -%}
 
+  <script>
+    const savedTheme = window.localStorage.getItem('theme-preference');
+    if (savedTheme === 'light' || savedTheme === 'dark') {
+      document.documentElement.dataset.theme = savedTheme;
+    }{% if site.darkmode == false %} else if (window.matchMedia('(prefers-color-scheme: dark)').matches) {
+      document.documentElement.dataset.theme = 'dark';
+    }{% endif %}
+  </script>
+
   <link rel="stylesheet" href="{{ '/assets/main.css' | relative_url }}">
   <link rel="shortcut icon" type="image/x-icon" href="{{ site.favicon | default: '/assets/favicon.ico' | relative_url }}">
 

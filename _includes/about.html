@@ -9,6 +9,13 @@
     {%- endif -%}
     <div class="{{ 'col-xs-12 ' }}{%- if site.about_profile_image -%}col-sm-8 col-md-9 col-print-12{%- endif -%}">
       {{ site.about_content | strip | markdownify }}
+      {%- if site.about_tools -%}
+        <ul class="about-tools" aria-label="Tools and technologies">
+          {%- for tool in site.about_tools -%}
+            <li>{{ tool | escape }}</li>
+          {%- endfor -%}
+        </ul>
+      {%- endif -%}
     </div>
   </div>
 </div>

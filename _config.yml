@@ -49,103 +49,42 @@ linkedin_username: thomas-barker2001
 about_profile_image: images/profile.jpg
 about_content: | # this will include new lines to allow paragraphs
 
-  Software Developer currently specialising in application development in Python and C++.
-  Currently working for Bank Of America, I have gained valuable experience in the defence and finance industries.
+  I enjoy digging into how complex systems work and finding practical ways to make them clearer and easier to maintain.
+  My experience spans FX-pricing applications, analysis tools, test automation, and deployment systems.
 
-  Personal developer philosophy focuses on creating clean and efficient developer experience with a focus on code quality.
-  Developed with a range of different languages/frameworks and enjoy the opportunity to work with new technologies.
-  Confident to work with Python, C++, Docker, Java, Jenkins, Git and Red Hat Enterprise Linux.
+about_tools:
+  - React
+  - Python
+  - C++
+  - Quartz
+  - Docker
+  - Java
+  - Jenkins
+  - Ansible
+  - Git
+  - Red Hat Enterprise Linux
 
 
 content:
-  - title: Experience
+  - title: Recent Experience
     layout: list
     content:
       - layout: left
         border: weak  # Value of `weak` will display a weak border below this item. # Any
                 # other value (or no value) means no border will be displayed
-        title: Bank Of America Merrill Lynch
-        sub_title: AVP Software Engineer
-        caption: Jan 2026 - Present
+        title: Bank of America
+        sub_title: FX Options and Derivatives
+        caption: November 2024 - Present
         description: | # this will include new lines to allow paragraphs
-          AVP Software Engineer working within the FX Options and Derivatives team. Working on various applications within
-          the Pricing and Risk systems.
+          **AVP Software Engineer (January 2026 - Present)**
 
-      - layout: left
-        border: weak  # Value of `weak` will display a weak border below this item. # Any
-                # other value (or no value) means no border will be displayed
-        title: MThree
-        sub_title: FX Options and Derivatives Software Engineer
-        caption: November 2024 - Jan 2026
-        description: | # this will include new lines to allow paragraphs
-          Contracted to Bank of America within the FX Options and Derivatives team, focusing on development with Quartz and Python.
-          Contributed to business-as-usual tasks and led initiatives to design and implement machine learning models for financial
-          instrument classification and named entity recognition of key attributes. Additionally, maintained and enhanced the team's
-          web services infrastructure to support evolving business needs.
+          Continuing in the pre-trade FX options team as a full-stack engineer, developing React applications for FXD pricing
+          and an LLM-based component for options analysis.
 
-      - layout: left
-        border: weak  # Value of `weak` will display a weak border below this item. # Any
-                # other value (or no value) means no border will be displayed
-        title: BAE Systems Digital Intelligence
-        sub_title: Software Engineer
-        caption: September 2022 - present
-        link: https://www.baesystems.com/en/digital
-        description: | # this will include new lines to allow paragraphs
-          Assessed feasibility, designed and implemented a Python Pytest test harness for a large component for a time critical
-          project. Created and deployed the test harness using a container based mechanism.
+          Earlier MThree contract (November 2024 - January 2026): built ML models for instrument classification and named-entity
+          recognition using Quartz and Python, and maintained the team's web services. Also extended the parallelisable calculator
+          risk framework, reducing FX Greeks report execution time by **20%**.
 
-          Managed, mentored and reviewed two other graduates on the project. Co-ordinated with colleagues and introduced a
-          test-driven development process using the test-harness into the team
-
-          Created an automated deployment and test pipeline for a system of components using Jenkins/Ansible, this reduced
-          deployment time from 4 hours to 30 minutes. In addition to having reproducible deployments of development
-          infrastructure.
-
-          Modernised the build system and components for a department, including writing a Jenkins groovy shared library.
-
-          Influenced the development of a new RPM publishing and developer workflow uplifting more than two dozen Python
-          and C++ components from Centos 7 to AlmaLinux 9.
-
-
-      - layout: left
-        border: weak  # Value of `weak` will display a weak border below this item. # Any
-          # other value (or no value) means no border will be displayed
-        title: BAE Systems Digital Intelligence
-        sub_title: Software Engineer (Intern)
-        caption: June 2021 - September 2021
-        link: https://www.baesystems.com/en/digital
-        description: | # this will include new lines to allow paragraphs
-          Collaborated on a challenging project that involved extending a legacy test harness using python.
-
-          Introduced continuous integration into the test harness repository, using a Jenkins pipeline, this streamlined the development process and improved confidence in the code.
-
-          Gained industry experience with Python, Docker, continuous integration techniques and RH-based OS Linux.
-
-      - layout: left
-        border: weak  # Value of `weak` will display a weak border below this item. # Any
-          # other value (or no value) means no border will be displayed
-        title: Cascade
-        sub_title: Volunteer Backend Software Engineer
-        caption: June 2020 - December 2020
-        description: | # this will include new lines to allow paragraphs
-          Volunteered to develop the backend for a sustainable choice app/web application.
-          Led the backend coding team on this project, creating the web API using the Django REST framework.
-
-          Authored the deployment mechanism to the linux server backend.
-
-      - layout: left
-          # other value (or no value) means no border will be displayed
-        title: Open Roberta
-        sub_title: Student Software Developer
-        link: https://github.com/OpenRoberta/openroberta-lab
-        caption: June 2020 - September 2020
-        description: | # this will include new lines to allow paragraphs
-          Extended Open Roberta's robot simulation stack machine interpreter in typescript
-          to allow users to see the current code executing by highlighting the code blocks.
-
-          Developed debugging functionality for the robot simulation in typescript for users.
-          Completed final testing and provided a demo of work as a part of the end of project presentation.
-          Gained first practical experience extending a pre-established open-source codebase.
   - title: Education
     layout: list
     content:
@@ -154,12 +93,44 @@ content:
         sub_title: BA Computer Science
         caption: September 2019 - June 2022
         description: | # this will include new lines to allow paragraphs
-          Picked key skills such as team work and project management.
-          Majority of modules focused on concepts with languages being learnt by implementing these practically.
-          Gained the ability to quickly pick up new languages and technologies some of these include: OCaml, Java, C/C++, Python, SQL, Prolog, Git and Verilog.
-          Favourite modules included: Concurrent and Distributed Computing, Advanced Computer Architecture and Optimising Compilers.
+          **Areas of focus:** Concurrent and distributed computing, advanced computer architecture, and optimising compilers.
 
-          While at Cambridge spent free time attending Hackathons, exploring the gorgeous Cambridgeshire countryside and partaking in societies.
+          **Coursework:** OCaml, Java, C/C++, Python, SQL, Prolog, Git, and Verilog.
+
+  - title: Further Experience
+    layout: list
+    content:
+      - layout: left
+        border: weak  # Value of `weak` will display a weak border below this item. # Any
+                # other value (or no value) means no border will be displayed
+        title: BAE Systems Digital Intelligence
+        sub_title: Software Engineer
+        caption: September 2022 - November 2024
+        description: | # this will include new lines to allow paragraphs
+          - Assessed, designed, and deployed a containerised Python/Pytest harness for a large, time-critical component; introduced test-driven development and mentored two graduates.
+          - Automated Jenkins/Ansible deployment and test pipelines, enabling reproducible development deployments and cutting deployment time from **four hours to 30 minutes**.
+          - Modernised department builds, created a shared Jenkins library, and helped shape RPM publishing for **more than two dozen components** moving from CentOS 7 to AlmaLinux 9.
+
+      - layout: left
+        border: weak  # Value of `weak` will display a weak border below this item. # Any
+          # other value (or no value) means no border will be displayed
+        title: Cascade
+        sub_title: Volunteer Backend Software Engineer
+        caption: June 2020 - December 2020
+        description: | # this will include new lines to allow paragraphs
+          - Led backend development for a sustainability-focused web app, building its API with Django REST Framework.
+          - Created the deployment process for the Linux server.
+
+      - layout: left
+          # other value (or no value) means no border will be displayed
+        title: Open Roberta
+        sub_title: Student Software Developer
+        link: https://github.com/OpenRoberta/openroberta-lab
+        link_text: Open Roberta project
+        caption: June 2020 - September 2020
+        description: | # this will include new lines to allow paragraphs
+          - Extended the TypeScript interpreter in Open Roberta's robot simulator to highlight the code currently executing.
+          - Added debugging functionality, completed final testing, and demonstrated the work.
   - title: Projects # Title for the section
     layout: list # Type of content section (list/text)
     content:
@@ -167,24 +138,21 @@ content:
         title: Bluetooth Low Energy Geolocation
         link: https://github.com/TechTurtle11/ble-geolocation
         link_text: ble-geolocation
+        image: /assets/images/ble-geolocation.svg
+        image_alt: Concept illustration of a GPS satellite signal blocked by forest canopy, with BLE beacons estimating a location.
+        image_caption: Illustrative concept, not a project screenshot.
         description: | # this will include new lines to allow paragraphs
 
-          Traditionally GPS provides Radiolocation outside with successful results;
-          however in some environments such as the rainforest this provides inaccurate results due
-          to environmental factors.
-          The project aimed to build a Bluetooth Low Energy (BLE) localisation system to produce more accurate results.
-
-          Received a first for the 10000 word dissertation with the project results being a promising
-          indicator of real world use cases for the technology.
+          Final-year dissertation exploring Bluetooth Low Energy (BLE) localisation as an alternative to GPS in rainforest environments,
+          where dense canopy can make satellite positioning unreliable. The dissertation received a first.
 
           **[Read Dissertation In Full](./assets/geolocation_in_a_rainforest.pdf)**
-
 
   - title: A Little More About Me
     layout: text
     content: | # this will include new lines to allow paragraphs
 
-      Enjoy the outdoors and various sports such as swimming. Additionally, an Avid cyclist, cinema-goer and cider enthusiast.
+      Outside work, I enjoy cycling, swimming, the cinema, and getting outdoors.
 
 # Footer
 footer_show_references: true

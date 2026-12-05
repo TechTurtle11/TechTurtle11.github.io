@@ -11,6 +11,13 @@
         </a>
       {%- endif -%}
 
+      {%- if item.image -%}
+        <figure class="project-figure">
+          <img src="{{ item.image | relative_url }}" alt="{{ item.image_alt | default: '' | escape }}" loading="lazy">
+          {%- if item.image_caption -%}<figcaption>{{ item.image_caption | escape }}</figcaption>{%- endif -%}
+        </figure>
+      {%- endif -%}
+
       <p class="no-print aditional-links">
         {% for link in item.additional_links %}
           {% include a.html href=link.url class="" %}

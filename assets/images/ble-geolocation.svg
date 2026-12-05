@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 460" role="img" aria-labelledby="title description">
+  <title id="title">BLE geolocation concept</title>
+  <desc id="description">A GPS satellite signal is blocked by a dense forest canopy while Bluetooth beacons provide signals to a receiver below.</desc>
+  <defs>
+    <linearGradient id="sky" x1="0" x2="0" y1="0" y2="1">
+      <stop offset="0" stop-color="#eaf3ed"/>
+      <stop offset="1" stop-color="#dcebe1"/>
+    </linearGradient>
+    <filter id="shadow" x="-30%" y="-30%" width="160%" height="160%">
+      <feDropShadow dx="0" dy="8" stdDeviation="10" flood-color="#315b48" flood-opacity=".12"/>
+    </filter>
+  </defs>
+  <rect width="760" height="460" rx="24" fill="url(#sky)"/>
+  <circle cx="640" cy="82" r="34" fill="#f3d9a8" opacity=".8"/>
+  <path d="M0 257C92 230 160 249 242 235s166-23 245-2 176 8 273-19v246H0Z" fill="#c6dccd"/>
+  <path d="M0 330c121-39 212-22 324-34 128-14 275-7 436 18v146H0Z" fill="#a8c9b4"/>
+  <path d="M0 390c113-22 214-4 330-18 152-18 284-2 430 13v75H0Z" fill="#8bb49b"/>
+
+  <g fill="#739d82">
+    <circle cx="77" cy="185" r="78"/>
+    <circle cx="177" cy="163" r="94"/>
+    <circle cx="300" cy="193" r="79"/>
+    <circle cx="492" cy="170" r="91"/>
+    <circle cx="620" cy="188" r="96"/>
+    <circle cx="727" cy="208" r="76"/>
+  </g>
+  <g fill="#5f8e71">
+    <circle cx="38" cy="218" r="51"/>
+    <circle cx="126" cy="224" r="65"/>
+    <circle cx="254" cy="220" r="53"/>
+    <circle cx="426" cy="218" r="61"/>
+    <circle cx="558" cy="220" r="58"/>
+    <circle cx="690" cy="229" r="66"/>
+  </g>
+  <g stroke="#496f59" stroke-linecap="round" stroke-width="13">
+    <path d="M77 216v168"/>
+    <path d="M177 203v174"/>
+    <path d="M300 226v154"/>
+    <path d="M492 208v174"/>
+    <path d="M620 218v162"/>
+    <path d="M727 238v143"/>
+  </g>
+
+  <path d="M98 68 242 130" fill="none" stroke="#718a7a" stroke-dasharray="8 10" stroke-linecap="round" stroke-width="4" opacity=".7"/>
+  <g transform="translate(45 40) rotate(-18 39 25)" fill="#f7faf7" stroke="#567866" stroke-linejoin="round" stroke-linecap="round" stroke-width="3">
+    <rect x="28" y="13" width="23" height="25" rx="4"/>
+    <path d="M28 17H5v17h23M51 17h23v17H51Z" fill="#b9d1c3"/>
+    <path d="M13 17v17m8-17v17M59 17v17m8-17v17M39 13V4m-6 0h12M39 38v10m-6 0h12"/>
+  </g>
+  <path d="m216 121 32 22" fill="none" stroke="#b87748" stroke-dasharray="6 8" stroke-linecap="round" stroke-width="4"/>
+  <path d="m237 119 15 15m0-15-15 15" fill="none" stroke="#b87748" stroke-linecap="round" stroke-width="5"/>
+
+  <g fill="none" stroke="#f8fcf8" stroke-width="3" opacity=".9">
+    <path d="M202 279c20-22 52-22 73 0"/>
+    <path d="M188 263c28-32 73-32 101 0"/>
+    <path d="M478 277c18-21 49-21 67 0"/>
+    <path d="M465 261c26-30 67-30 93 0"/>
+  </g>
+  <g fill="#276d55" stroke="#f5faf6" stroke-width="5">
+    <circle cx="238" cy="299" r="12"/>
+    <circle cx="511" cy="299" r="12"/>
+  </g>
+  <path d="M250 301c43-34 74-43 110-31m39 0c35-13 68-4 98 31" fill="none" stroke="#276d55" stroke-dasharray="7 9" stroke-linecap="round" stroke-width="4"/>
+
+  <g filter="url(#shadow)">
+    <rect x="354" y="214" width="72" height="132" rx="17" fill="#f9fcf9" stroke="#315b48" stroke-width="5"/>
+    <rect x="363" y="228" width="54" height="93" rx="8" fill="#e4f0e8"/>
+    <circle cx="390" cy="334" r="5" fill="#739d82"/>
+    <path d="M390 245c-14 0-25 11-25 25 0 18 25 43 25 43s25-25 25-43c0-14-11-25-25-25Z" fill="#bd7144"/>
+    <circle cx="390" cy="270" r="8" fill="#fff8ef"/>
+  </g>
+
+  <g fill="#315b48" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="700">
+    <text x="44" y="425">GPS signal blocked by canopy</text>
+    <text x="488" y="425">BLE beacon signals</text>
+  </g>
+</svg>
