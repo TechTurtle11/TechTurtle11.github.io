@@ -50,7 +50,7 @@ about_profile_image: images/profile.jpg
 about_content: | # this will include new lines to allow paragraphs
 
   I enjoy digging into how complex systems work and finding practical ways to make them clearer and easier to maintain.
-  My experience spans FX-pricing applications, analysis tools, test automation, and deployment systems.
+  My experience spans FX-pricing applications, LLM-based options analysis, test automation, and deployment systems.
 
 about_tools:
   - React
