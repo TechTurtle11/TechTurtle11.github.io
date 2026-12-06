@@ -53,17 +53,20 @@ about_content: | # this will include new lines to allow paragraphs
   I turn complex technical problems into clear, dependable software. My work spans FX-pricing applications, LLM-assisted options analysis,
   test automation, and deployment systems, with a focus on performance, maintainability, and real-world impact.
 
-about_tools:
-  - React
-  - Python
-  - C++
-  - Quartz
-  - Docker
-  - Java
-  - Jenkins
-  - Ansible
-  - Git
-  - Red Hat Enterprise Linux
+about_skills:
+  - title: Languages & frameworks
+    skills:
+      - Python
+      - C++
+      - React
+      - Quartz
+  - title: Platforms & delivery
+    skills:
+      - Docker
+      - Jenkins
+      - Ansible
+      - Git
+      - Red Hat Enterprise Linux
 
 
 content:

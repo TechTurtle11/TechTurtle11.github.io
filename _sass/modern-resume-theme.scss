@@ -475,16 +475,30 @@ button:focus-visible, a:focus-visible {
   line-height: 1.85;
 }
 
-.about-tools {
+.about-skills {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 18px 28px;
+  margin-top: 24px;
+}
+
+.skill-group h4 {
+  margin: 0 0 10px;
+  color: var(--ink);
+  font-size: 1.35rem;
+  font-weight: 600;
+}
+
+.skill-group ul {
   display: flex;
   flex-wrap: wrap;
   gap: 8px;
-  margin: 18px 0 0;
+  margin: 0;
   padding: 0;
   list-style: none;
 }
 
-.about-tools li {
+.skill-group li {
   padding: 5px 10px;
   border: 1px solid var(--line);
   border-radius: 999px;
@@ -492,6 +506,102 @@ button:focus-visible, a:focus-visible {
   color: var(--muted);
   font-size: 1.2rem;
   line-height: 1.4;
+}
+
+.cv-print-link {
+  padding: 0;
+  border: 0;
+  background: none;
+  color: var(--muted);
+  cursor: pointer;
+  font-family: inherit;
+}
+
+.cv-print-link:hover, .cv-print-link:focus {
+  color: var(--accent);
+}
+
+@media print {
+  @page {
+    size: A4;
+    margin: 14mm 16mm;
+  }
+
+  body {
+    background: #fff !important;
+    color: #202820 !important;
+    font-size: 9pt;
+  }
+
+  .site-shell, .page-content > .wrapper {
+    width: auto;
+    margin: 0;
+  }
+
+  .scroll-progress, .site-nav, .hero-actions, .site-footer .back-to-top {
+    display: none !important;
+  }
+
+  .site-header {
+    border: 0;
+  }
+
+  .hero {
+    min-height: 0;
+    display: block;
+    padding: 0 0 14pt;
+  }
+
+  .hero-copy, .hero-aside {
+    animation: none;
+  }
+
+  .hero h1 {
+    margin: 6pt 0;
+    font-size: 28pt;
+  }
+
+  .hero-description {
+    font-size: 13pt;
+  }
+
+  .hero-aside {
+    margin-top: 10pt;
+    padding: 0;
+    border: 0;
+    background: none;
+    box-shadow: none;
+  }
+
+  .hero-aside p, .intro-container p {
+    font-size: 9pt;
+    line-height: 1.45;
+  }
+
+  .page-content .container {
+    margin-top: 14pt;
+  }
+
+  .page-content h3 {
+    margin-bottom: 5pt;
+    font-size: 14pt;
+  }
+
+  .layout {
+    grid-template-columns: 150px minmax(0, 1fr);
+    gap: 18pt;
+    padding: 10pt 0;
+    break-inside: avoid;
+  }
+
+  .has-scroll-reveal .scroll-reveal {
+    opacity: 1 !important;
+    transform: none !important;
+  }
+
+  .no-print, .no-print * {
+    display: none !important;
+  }
 }
 
 .layout {
