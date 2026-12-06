@@ -508,19 +508,6 @@ button:focus-visible, a:focus-visible {
   line-height: 1.4;
 }
 
-.cv-print-link {
-  padding: 0;
-  border: 0;
-  background: none;
-  color: var(--muted);
-  cursor: pointer;
-  font-family: inherit;
-}
-
-.cv-print-link:hover, .cv-print-link:focus {
-  color: var(--accent);
-}
-
 @media print {
   @page {
     size: A4;

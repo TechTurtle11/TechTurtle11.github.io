@@ -1,10 +1,5 @@
 const root = document.documentElement;
 const themeToggle = document.querySelector("#theme-toggle");
-const printCvButton = document.querySelector("#print-cv");
-
-if (printCvButton) {
-  printCvButton.addEventListener("click", () => window.print());
-}
 
 if (themeToggle) {
   const updateThemeToggle = () => {
