@@ -10,6 +10,7 @@ name: Thomas Barker
 title: Software Engineer
 email: thomasjakebarker@outlook.com
 location: London, UK
+description: Thomas Barker is a London-based full-stack software engineer building practical systems across financial services and defence.
 # email_title: Email (Email title override)
 #phone: Your phone number (optional)
 # phone_title: Phone (Phone title override)
@@ -45,12 +46,12 @@ linkedin_username: thomas-barker2001
 # google_analytics: "UA-00000000-0"
 
 # About Section
-# about_title: About Me (Use this to override about section title)
+# about_title: Profile (Use this to override about section title)
 about_profile_image: images/profile.jpg
 about_content: | # this will include new lines to allow paragraphs
 
-  I enjoy digging into how complex systems work and finding practical ways to make them clearer and easier to maintain.
-  My experience spans FX-pricing applications, LLM-based options analysis, test automation, and deployment systems.
+  I turn complex technical problems into clear, dependable software. My work spans FX-pricing applications, LLM-assisted options analysis,
+  test automation, and deployment systems, with a focus on performance, maintainability, and real-world impact.
 
 about_tools:
   - React
@@ -78,19 +79,20 @@ content:
         description: | # this will include new lines to allow paragraphs
           **AVP Software Engineer (January 2026 - Present)**
 
-          Continuing in the pre-trade FX options team as a full-stack engineer, developing React applications for FXD pricing
-          and an LLM-based component for options analysis.
+          Building full-stack React and Python applications for pre-trade FX options pricing, including an LLM-assisted
+          assistant for traders and sales that uses past RFQ data and live workstation context such as volatility surface data.
 
-          Earlier MThree contract (November 2024 - January 2026): built ML models for instrument classification and named-entity
-          recognition using Quartz and Python, and maintained the team's web services. Also extended the parallelisable calculator
-          risk framework, reducing FX Greeks report execution time by **20%**.
+          I joined as an MThree contractor in November 2024 and converted to a permanent Bank of America role in January 2026.
+          Earlier work included developing Quartz and Python models for instrument classification and named-entity recognition,
+          maintaining FX pricing web services, and improving the parallel risk framework to reduce FX Greeks report execution
+          time by **20%**.
 
   - title: Education
     layout: list
     content:
       - layout: top-left
         title: Pembroke College, University Of Cambridge
-        sub_title: BA Computer Science
+        sub_title: BA Computer Science, 2:1; MA (Cantab)
         caption: September 2019 - June 2022
         description: | # this will include new lines to allow paragraphs
           **Areas of focus:** Concurrent and distributed computing, advanced computer architecture, and optimising compilers.
@@ -107,9 +109,9 @@ content:
         sub_title: Software Engineer
         caption: September 2022 - November 2024
         description: | # this will include new lines to allow paragraphs
-          - Assessed, designed, and deployed a containerised Python/Pytest harness for a large, time-critical component; introduced test-driven development and mentored two graduates.
-          - Automated Jenkins/Ansible deployment and test pipelines, enabling reproducible development deployments and cutting deployment time from **four hours to 30 minutes**.
-          - Modernised department builds, created a shared Jenkins library, and helped shape RPM publishing for **more than two dozen components** moving from CentOS 7 to AlmaLinux 9.
+          - Designed and deployed a containerised Python/Pytest harness for a large, time-critical component, establishing test-driven development and mentoring two graduates.
+          - Built Jenkins and Ansible deployment pipelines that made development environments reproducible and reduced deployment time from **four hours to 30 minutes**.
+          - Modernised departmental builds with a shared Jenkins library and helped migrate the RPM publishing workflow for **more than two dozen components** from CentOS 7 to AlmaLinux 9, improving release reliability.
 
       - layout: left
         border: weak  # Value of `weak` will display a weak border below this item. # Any
@@ -118,8 +120,8 @@ content:
         sub_title: Volunteer Backend Software Engineer
         caption: June 2020 - December 2020
         description: | # this will include new lines to allow paragraphs
-          - Led backend development for a sustainability-focused web app, building its API with Django REST Framework.
-          - Created the deployment process for the Linux server.
+          - Led backend development for a sustainability-focused web application, designing and implementing its API with Django REST Framework.
+          - Established the deployment process for the Linux server.
 
       - layout: left
           # other value (or no value) means no border will be displayed
@@ -129,8 +131,8 @@ content:
         link_text: Open Roberta project
         caption: June 2020 - September 2020
         description: | # this will include new lines to allow paragraphs
-          - Extended the TypeScript interpreter in Open Roberta's robot simulator to highlight the code currently executing.
-          - Added debugging functionality, completed final testing, and demonstrated the work.
+          - Enhanced Open Roberta's TypeScript interpreter to highlight the code currently executing in its robot simulator.
+          - Delivered debugging functionality through final testing and a project demonstration.
   - title: Projects # Title for the section
     layout: list # Type of content section (list/text)
     content:
@@ -143,16 +145,17 @@ content:
         image_caption: Illustrative concept, not a project screenshot.
         description: | # this will include new lines to allow paragraphs
 
-          Final-year dissertation exploring Bluetooth Low Energy (BLE) localisation as an alternative to GPS in rainforest environments,
-          where dense canopy can make satellite positioning unreliable. The dissertation received a first.
+          Final-year dissertation investigating Bluetooth Low Energy (BLE) localisation as an alternative to GPS in dense rainforest,
+          where canopy coverage can make satellite positioning unreliable.
 
-          **[Read Dissertation In Full](./assets/geolocation_in_a_rainforest.pdf)**
+          **[Read the dissertation](./assets/geolocation_in_a_rainforest.pdf)**
 
-  - title: A Little More About Me
+  - title: Beyond Work
     layout: text
     content: | # this will include new lines to allow paragraphs
 
-      Outside work, I enjoy cycling, swimming, the cinema, and getting outdoors.
+      Away from the keyboard, I enjoy cycling and swimming, spending time at the cinema, and getting outdoors. I’m always happy to
+      swap recommendations for a good ride, swim, film, or walking route.
 
 # Footer
 footer_show_references: true
