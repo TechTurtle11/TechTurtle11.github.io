@@ -1,12 +1,12 @@
-version: '3'
-
 services:
   jekyll:
-    image: jekyll/jekyll:3.8
-    container_name: modern-resume-theme
-    command: jekyll serve --watch --force_polling --verbose
+    image: ruby:3.4
+    pull_policy: always
+    working_dir: /srv/jekyll
+    environment:
+      BUNDLE_PATH: vendor/bundle
+    command: sh -c "bundle install && bundle exec jekyll serve --host 0.0.0.0 --watch --force_polling"
     ports:
       - 4000:4000
-      - 35729:35729
     volumes:
       - ./:/srv/jekyll

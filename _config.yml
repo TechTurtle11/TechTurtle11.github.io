@@ -1,9 +1,7 @@
 # Site
-repository: Git repository where your resume will be hosted, only required if you are hosting on GitHub (eg. sproogen/modern-resume-theme)
+repository: TechTurtle11/TechTurtle11.github.io
+url: https://techturtle11.github.io
 # favicon: Directory of your favicon (eg. images/favicon.ico)(optional)
-
-# Content configuration version
-version: 2
 
 # Personal info
 name: Thomas Barker
@@ -11,39 +9,12 @@ title: Software Engineer
 email: thomasjakebarker@outlook.com
 location: London, UK
 description: Thomas Barker is a London-based full-stack software engineer building practical systems across financial services and defence.
-# email_title: Email (Email title override)
-#phone: Your phone number (optional)
-# phone_title: Phone (Phone title override)
-#website: Your website (eg. https://google.com)(optional)
-# website_title: Web (Website title override)
-
 # Dark Mode (true/false/never)
 darkmode: false
 
 # Social links
-#twitter_username: jekyllrb
-github_username:  TechTurtle11
-#stackoverflow_username: "00000001"
-#dribbble_username: jekyll
-#facebook_username: jekyll
-#flickr_username: jekyll
+github_username: TechTurtle11
 linkedin_username: thomas-barker2001
-#xing_username: jekyll
-#pinterest_username: jekyll
-#youtube_username: jekyll
-#orcid_username: 0000-0000-0000-0000
-#googlescholar_username: D847cGsAAAAJ
-
-# Additional icon links
-## - title: another link
-#   icon: font awesome brand icon name (eg. fab fa-twitter) (https://fontawesome.com/icons?d=gallery&s=brands&m=free)
-#   url: Link url (eg. https://google.com)
-
-# Google Analytics and Tag Manager
-# Using more than one of these may cause issues with reporting
-# gtm: "GTM-0000000"
-# gtag: "UA-00000000-0"
-# google_analytics: "UA-00000000-0"
 
 # About Section
 # about_title: Profile (Use this to override about section title)
@@ -160,14 +131,6 @@ content:
       Away from the keyboard, I enjoy cycling and swimming, spending time at the cinema, and getting outdoors. I’m always happy to
       swap recommendations for a good ride, swim, film, or walking route.
 
-# Footer
-footer_show_references: true
-# references_title: References on request (Override references text)
-
-# Build settings
-# theme: modern-resume-theme (Use this is you are hosting your resume yourself)
-# remote_theme: sproogen/modern-resume-theme (Use this if you are hosting your resume on GitHub)
-
 sass:
   sass_dir: _sass
   style: compressed
@@ -175,15 +138,10 @@ sass:
 plugins:
  - jekyll-seo-tag
 
-exclude : [
-  "Gemfile",
-  "Gemfile.lock",
-  "node_modules",
-  "vendor/bundle/",
-  "vendor/cache/",
-  "vendor/gems/",
-  "vendor/ruby/",
-  "lib/",
-  "scripts/",
-  "docker-compose.yml",
-  ]
+exclude:
+  - README.md
+  - LICENSE
+  - docker-compose.yml
+  - Gemfile
+  - Gemfile.lock
+  - vendor/
