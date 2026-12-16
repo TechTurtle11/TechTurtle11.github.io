@@ -6,7 +6,6 @@ if (themeToggle) {
     const isDark = root.dataset.theme === "dark";
     themeToggle.setAttribute("aria-pressed", String(isDark));
     themeToggle.setAttribute("aria-label", `Switch to ${isDark ? "light" : "dark"} theme`);
-    themeToggle.querySelector("i").className = `fas fa-${isDark ? "sun" : "moon"}`;
   };
 
   themeToggle.addEventListener("click", () => {

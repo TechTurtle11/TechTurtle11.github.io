@@ -1,10 +1,10 @@
 # Thomas Barker — Portfolio
 
-Personal portfolio and CV website, built with Jekyll and hosted as a GitHub Pages site.
+Personal portfolio and CV website, built with Jekyll and hosted on GitHub Pages.
 
 ## Preview locally
 
-The site uses Jekyll and GitHub Pages. CI builds with the latest Ruby 3.4 patch and the locked `github-pages` dependency. Docker Compose provides the recommended local preview (Docker Engine and Compose are required):
+The site uses Jekyll 4 and Dart Sass. CI builds with the latest Ruby 3.4 patch and the locked dependencies. Docker Compose provides the recommended local preview (Docker Engine and Compose are required):
 
 1. Start Docker (or your Docker runtime).
 2. From the repository root, run:
@@ -39,6 +39,6 @@ The “Save CV as PDF” button opens the browser print dialog. Choose **Save as
 - Preview the page at desktop and mobile widths, and check the print preview.
 - Keep employment details accurate and do not publish confidential employer or client information.
 
-The [GitHub Actions workflow](.github/workflows/ci-workflow.yml) checks that the site builds on pushes and pull requests to `master`. GitHub Pages publishes from `master` using the existing branch-based setup; keep **Pages → Build and deployment → Source** set to **Deploy from a branch**, with the `master` branch and `/ (root)` folder selected.
+The [GitHub Actions workflow](.github/workflows/ci-workflow.yml) builds the site on pushes and pull requests to `master`; successful pushes to `master` are deployed to GitHub Pages. In repository settings, keep **Pages → Build and deployment → Source** set to **GitHub Actions**. Pull requests are build-checked but never deployed.
 
 For repository-specific agent guidance, see [AGENTS.md](AGENTS.md) and the [portfolio maintenance skill](.github/skills/portfolio-site-maintenance/SKILL.md).

@@ -1,13 +1,13 @@
 <div class="container intro-container">
   <h3 id="{{ site.about_title | slugify | default: 'about-me' }}">{{ site.about_title | default:
   "About Me" }}</h3>
-  <div class="row clearfix">
+  <div class="about-grid{% if site.about_profile_image %} has-profile{% endif %}">
     {%- if site.about_profile_image -%}
-      <div class="col-xs-12 col-sm-4 col-md-3 no-print">
+      <div class="about-profile no-print">
         <span class="profile-img" style="background-image: url({{ site.about_profile_image | relative_url }})"></span>
       </div>
     {%- endif -%}
-    <div class="{{ 'col-xs-12 ' }}{%- if site.about_profile_image -%}col-sm-8 col-md-9 col-print-12{%- endif -%}">
+    <div class="about-copy">
       {{ site.about_content | strip | markdownify }}
       {%- if site.about_skills -%}
         <div class="about-skills" aria-label="Technical skills">

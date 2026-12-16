@@ -1,8 +1,8 @@
-@import "base";
-@import "button";
-@import "type";
-@import "dark";
-@import "icons";
+@use "base";
+@use "button";
+@use "type";
+@use "dark";
+@use "icons";
 
 .header-right p {
   margin-bottom: 3px;
@@ -88,10 +88,6 @@
       color: inherit;
       font-style: italic;
       font-weight: 300;
-    }
-
-    .fa {
-      font-size: 2rem;
     }
 
     .link {
@@ -277,6 +273,7 @@ button:focus-visible, a:focus-visible {
   font-size: 2.4rem;
   font-weight: 700;
   letter-spacing: -0.08em;
+  text-decoration: none;
 }
 
 .brand-mark span {
@@ -437,27 +434,12 @@ button:focus-visible, a:focus-visible {
   text-align: left;
 }
 
-.intro-container .row {
+.intro-container .about-grid.has-profile {
   display: grid;
   grid-template-columns: 190px minmax(0, 1fr);
   align-items: center;
   gap: 38px;
   margin: 0;
-}
-
-.intro-container .row::before,
-.intro-container .row::after,
-.layout::before,
-.layout::after,
-.text-container .row::before,
-.text-container .row::after {
-  display: none;
-}
-
-.intro-container .row > [class*="col-"] {
-  float: none;
-  width: auto;
-  padding: 0;
 }
 
 .profile-img {
@@ -512,6 +494,11 @@ button:focus-visible, a:focus-visible {
   @page {
     size: A4;
     margin: 14mm 16mm;
+  }
+
+  .intro-container .about-grid.has-profile {
+    grid-template-columns: 1fr;
+    gap: 0;
   }
 
   body {
@@ -600,10 +587,8 @@ button:focus-visible, a:focus-visible {
   border-bottom: 1px solid var(--line);
 }
 
-.layout > [class*="col-"] {
-  float: none;
-  width: auto;
-  padding: 0;
+.layout > * {
+  min-width: 0;
 }
 
 .layout .details, .layout-right .details, .layout-top-right .details {
@@ -696,11 +681,7 @@ button:focus-visible, a:focus-visible {
   padding-left: 0;
 }
 
-.text-container .row {
-  margin: 0;
-}
-
-.text-container .row > [class*="col-"] {
+.text-container .text-content {
   width: 100%;
   padding: 0;
 }
@@ -866,10 +847,6 @@ button:focus-visible, a:focus-visible {
     padding: 6px 8px;
   }
 
-  .theme-toggle span {
-    display: none;
-  }
-
   .hero {
     grid-template-columns: 1fr;
     gap: 22px;
@@ -881,7 +858,7 @@ button:focus-visible, a:focus-visible {
     padding: 20px;
   }
 
-  .intro-container .row {
+  .intro-container .about-grid.has-profile {
     grid-template-columns: 1fr;
     gap: 20px;
   }

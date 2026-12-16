@@ -27,4 +27,4 @@ description: Maintain this Jekyll portfolio's content, layouts, styles, assets, 
 
 ## Publishing
 
-GitHub Pages publishes from `master` using the repository's branch-based Pages configuration. The Actions workflow is build-only. Do not replace branch publishing with a Pages deployment workflow unless specifically requested.
+GitHub Actions builds the site on pushes and pull requests to `master`, and deploys only successful pushes to `master`. Keep **Pages → Build and deployment → Source** set to **GitHub Actions**. Do not switch back to branch-based publishing unless specifically requested.
