@@ -15,7 +15,7 @@
       {% for section in site.content %}
         <div class="container {{ section.layout }}-container {{ section.title | slugify }}-container">
           <h3 id="{{ section.title | slugify }}">{{ section.title }}</h3>
-          {% include {{ section.layout | prepend: "section-" | append: ".html" }} content=section.content %}
+          {% include {{ section.layout | prepend: "section-" | append: ".html" }} content=section.content section_title=section.title %}
         </div>
       {% endfor %}
     </div>

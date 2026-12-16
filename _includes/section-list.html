@@ -1,14 +1,16 @@
 {% for item in include.content %}
   <div class="layout layout-{{item.layout | default: 'left'}} border-{{item.border | default: 'no'}}">
     <div class="details">
-      <h4 id="{{ item.title | slugify }}">{{ item.title }}</h4>
+      {%- unless item.image -%}<h4 id="{{ item.title | slugify }}">{{ item.title }}</h4>{%- endunless -%}
       {%- if item.sub_title -%}<p><b>{{ item.sub_title }}</b></p>{%- endif -%}
-      {%- if item.caption -%}<p>{{ item.caption }}</p>{%- endif -%}
+      {%- if item.caption -%}<p class="{% if include.section_title == 'Recent Experience' %}role-dates{% endif %}">{{ item.caption }}</p>{%- endif -%}
 
       {%- if item.link -%}
-        {% include a.html href=item.link class="link" %}
-          {%- if item.link_text -%}{{ item.link_text }}{%- else -%}{{ item.link }}{%- endif -%}
-        </a>
+        {%- unless item.image -%}
+          {% include a.html href=item.link class="link" %}
+            {%- if item.link_text -%}{{ item.link_text | escape }}{%- else -%}{{ item.link | escape }}{%- endif -%}
+          </a>
+        {%- endunless -%}
       {%- endif -%}
 
       {%- if item.image -%}
@@ -27,6 +29,16 @@
       </p>
     </div>
     <div class="content">
+      {%- if item.image -%}
+        <h4 class="project-title" id="{{ item.title | slugify }}">{{ item.title | escape }}</h4>
+        {%- if item.link -%}
+          <p class="project-link">
+            {% include a.html href=item.link class="link" %}
+              {%- if item.link_text -%}{{ item.link_text | escape }}{%- else -%}{{ item.link | escape }}{%- endif -%}
+            </a>
+          </p>
+        {%- endif -%}
+      {%- endif -%}
       {%- if item.quote -%}
         <p class="quote">{{ item.quote }}</p>
       {%- endif -%}

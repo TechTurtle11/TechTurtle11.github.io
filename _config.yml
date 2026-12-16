@@ -16,21 +16,20 @@ darkmode: false
 github_username: TechTurtle11
 linkedin_username: thomas-barker2001
 
-# About Section
-# about_title: Profile (Use this to override about section title)
-about_profile_image: images/profile.jpg
-about_content: | # this will include new lines to allow paragraphs
-
-  I turn complex technical problems into clear, dependable software. My work spans FX-pricing applications, LLM-assisted options analysis,
-  test automation, and deployment systems, with a focus on performance, maintainability, and real-world impact.
+# Technical Skills
+about_title: Technical Skills
+about_profile_image: assets/images/profile.jpg
+about_content: |
+about_content: ""
 
 about_skills:
   - title: Languages & frameworks
     skills:
       - Python
       - C++
+      - TypeScript
       - React
-      - Quartz
+      - Quartz (Bank of America platform)
   - title: Platforms & delivery
     skills:
       - Docker
@@ -45,42 +44,24 @@ content:
     layout: list
     content:
       - layout: left
-        border: weak  # Value of `weak` will display a weak border below this item. # Any
-                # other value (or no value) means no border will be displayed
-        title: Bank of America
-        sub_title: FX Options and Derivatives
-        caption: November 2024 - Present
+        title: AVP Software Engineer
+        sub_title: Bank of America · FX Options and Derivatives
+        caption: January 2026 - Present
         description: | # this will include new lines to allow paragraphs
-          **AVP Software Engineer (January 2026 - Present)**
+          - Building full-stack React and Python applications for pre-trade FX options pricing.
+          - Developing an LLM assistant for traders and sales that combines historical RFQ data with live workstation context, including volatility surfaces, to support options analysis.
 
-          Building full-stack React and Python applications for pre-trade FX options pricing, including an LLM-assisted
-          assistant for traders and sales that uses past RFQ data and live workstation context such as volatility surface data.
-
-          I joined as an MThree contractor in November 2024 and converted to a permanent Bank of America role in January 2026.
-          Earlier work included developing Quartz and Python models for instrument classification and named-entity recognition,
-          maintaining FX pricing web services, and improving the parallel risk framework to reduce FX Greeks report execution
-          time by **20%**.
-
-  - title: Education
-    layout: list
-    content:
-      - layout: top-left
-        title: Pembroke College, University Of Cambridge
-        sub_title: BA Computer Science, 2:1; MA (Cantab)
-        caption: September 2019 - June 2022
-        description: | # this will include new lines to allow paragraphs
-          **Areas of focus:** Concurrent and distributed computing, advanced computer architecture, and optimising compilers.
-
-          **Coursework:** OCaml, Java, C/C++, Python, SQL, Prolog, Git, and Verilog.
-
-  - title: Further Experience
-    layout: list
-    content:
       - layout: left
-        border: weak  # Value of `weak` will display a weak border below this item. # Any
-                # other value (or no value) means no border will be displayed
-        title: BAE Systems Digital Intelligence
-        sub_title: Software Engineer
+        title: MThree Contractor
+        sub_title: Bank of America · FX Options and Derivatives
+        caption: November 2024 - December 2025
+        description: | # this will include new lines to allow paragraphs
+          - Developed Quartz and Python models for instrument classification and named-entity recognition, and maintained FX-pricing web services.
+          - Improved the parallel risk framework, reducing FX Greeks report execution time by **20%**.
+
+      - layout: left
+        title: Software Engineer
+        sub_title: BAE Systems Digital Intelligence
         caption: September 2022 - November 2024
         description: | # this will include new lines to allow paragraphs
           - Designed and deployed a containerised Python/Pytest harness for a large, time-critical component, establishing test-driven development and mentoring two graduates.
@@ -88,25 +69,23 @@ content:
           - Modernised departmental builds with a shared Jenkins library and helped migrate the RPM publishing workflow for **more than two dozen components** from CentOS 7 to AlmaLinux 9, improving release reliability.
 
       - layout: left
-        border: weak  # Value of `weak` will display a weak border below this item. # Any
-          # other value (or no value) means no border will be displayed
-        title: Cascade
-        sub_title: Volunteer Backend Software Engineer
+        title: Volunteer Backend Software Engineer
+        sub_title: Cascade
         caption: June 2020 - December 2020
         description: | # this will include new lines to allow paragraphs
           - Led backend development for a sustainability-focused web application, designing and implementing its API with Django REST Framework.
           - Established the deployment process for the Linux server.
 
       - layout: left
-          # other value (or no value) means no border will be displayed
-        title: Open Roberta
-        sub_title: Student Software Developer
+        title: Student Software Developer
+        sub_title: Open Roberta
         link: https://github.com/OpenRoberta/openroberta-lab
         link_text: Open Roberta project
         caption: June 2020 - September 2020
         description: | # this will include new lines to allow paragraphs
           - Enhanced Open Roberta's TypeScript interpreter to highlight the code currently executing in its robot simulator.
           - Delivered debugging functionality through final testing and a project demonstration.
+
   - title: Projects # Title for the section
     layout: list # Type of content section (list/text)
     content:
@@ -123,6 +102,17 @@ content:
           where canopy coverage can make satellite positioning unreliable.
 
           **[Read the dissertation](./assets/geolocation_in_a_rainforest.pdf)**
+
+  - title: Education
+    layout: list
+    content:
+      - layout: left
+        title: BA Computer Science, 2:1; MA&nbsp;(Cantab)
+        sub_title: Pembroke College, University of Cambridge
+        caption: September 2019 - June 2022
+        description: | # this will include new lines to allow paragraphs
+          - **Areas of focus:** Concurrent and distributed computing, advanced computer architecture, and optimising compilers.
+          - **Coursework:** OCaml, Java, C/C++, Python, SQL, Prolog, Git, and Verilog.
 
   - title: Beyond Work
     layout: text
